@@ -1,0 +1,23 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'cn.study.week'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cn.study.week'
+        minSdk 26
+        targetSdk 35
+        versionCode 12
+        versionName '0.12'
+    }
+}
+dependencies { implementation project(':timetableview') }
+
+
+
+
+
+
+
+
+
+

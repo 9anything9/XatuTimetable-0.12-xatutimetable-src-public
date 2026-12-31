@@ -1,0 +1,24 @@
+<resources>
+    <style name="ThemeWeek" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#155A50</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <string-array name="days">
+        <item>节</item><item>一</item><item>二</item><item>三</item><item>四</item><item>五</item><item>六</item><item>日</item>
+    </string-array>
+    <string-array name="palette">
+        <item>#167366</item><item>#5066A6</item><item>#A45739</item>
+        <item>#84518D</item><item>#316B86</item><item>#556B36</item>
+    </string-array>
+    <style name="Action" parent="android:style/Widget.Material.Button.Borderless">
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:textColor">#155A50</item>
+        <item name="android:minWidth">48dp</item>
+    </style>
+</resources>

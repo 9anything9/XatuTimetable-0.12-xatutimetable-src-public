@@ -1,0 +1,62 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="12dp" android:paddingTop="8dp" android:gravity="center_vertical">
+        <TextView android:id="@+id/title" android:text="一周课表" android:textSize="24sp" android:textStyle="bold"
+            android:textColor="#173931" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+        <Button style="@style/Action" android:id="@+id/home_course" android:text="返回首页" android:visibility="gone"/>
+        <Button style="@style/Action" android:id="@+id/source" android:text="教务"/>
+        <Button style="@style/Action" android:id="@+id/load" android:text="导入"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:id="@+id/page_course" android:orientation="vertical"
+            android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:id="@+id/summary" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="#536560" android:paddingHorizontal="16dp" android:textSize="13sp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:background="#EFF6F3" android:gravity="center">
+                <Button style="@style/Action" android:id="@+id/prev" android:text="上一周"/>
+                <Button style="@style/Action" android:id="@+id/week" android:layout_weight="1" android:textSize="17sp" android:textStyle="bold"/>
+                <Button style="@style/Action" android:id="@+id/next" android:text="下一周"/>
+            </LinearLayout>
+            <com.github.xatutimetable.timetableview.TimetableView android:id="@+id/grid"
+                android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                app:row_count="17" app:column_count="8" app:header_title="@array/days" app:side_cell_width="28dp"
+                app:cell_height="48dp" app:sticker_colors="@array/palette" app:start_time="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/page_exam" android:orientation="vertical" android:visibility="gone"
+            android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp" android:paddingTop="6dp" android:gravity="center_vertical">
+                <TextView android:id="@+id/exam_summary" android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_height="wrap_content" android:textColor="#536560" android:textSize="13sp"
+                    android:text="导入考试 JSON，自动安排考前提醒"/>
+                <Button style="@style/Action" android:id="@+id/exam_add" android:text="添加"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:background="#EFF6F3" android:gravity="center">
+                <Button style="@style/Action" android:id="@+id/exam_online" android:text="教务一键导入" android:textStyle="bold"/>
+                <Button style="@style/Action" android:id="@+id/exam_import" android:text="文件 / 粘贴"/>
+                <Button style="@style/Action" android:id="@+id/exam_clear" android:text="清空"/>
+            </LinearLayout>
+            <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <LinearLayout android:id="@+id/exam_list" android:orientation="vertical"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:padding="12dp"/>
+            </ScrollView>
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+        android:background="#F4F8F6" android:gravity="center" android:orientation="horizontal">
+        <TextView android:id="@+id/tab_course" android:text="课表" android:textSize="14sp" android:textStyle="bold"
+            android:textColor="#155A50" android:gravity="center"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"/>
+        <View android:layout_width="1dp" android:layout_height="24dp" android:background="#D5E3DE"/>
+        <TextView android:id="@+id/tab_exam" android:text="考试提醒" android:textSize="14sp"
+            android:textColor="#7C8C87" android:gravity="center"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"/>
+    </LinearLayout>
+</LinearLayout>
+
+
